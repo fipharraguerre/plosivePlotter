@@ -1,0 +1,725 @@
+{
+  "text": " Music As we know, things are through What's next is close at hand Some rethought to look backwards Or obey a command Ah I'm prepared for what's to come Pick numbers from above My choice of words is sore and dumb You talk because I can Ah Plunder time, see what we find To take back to the house But every name has a patenty And belongs to someone else",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 3.2600000000000002,
+      "end": 4.66,
+      "text": " Music",
+      "tokens": [
+        50364,
+        7609,
+        51128
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.8695064024491743,
+      "compression_ratio": 0.9154929577464789,
+      "no_speech_prob": 0.2509323060512543,
+      "words": [
+        {
+          "word": " Music",
+          "start": 3.2600000000000002,
+          "end": 4.66,
+          "probability": 0.007220955565571785
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 15.56,
+      "end": 22.4,
+      "text": " As we know, things are through",
+      "tokens": [
+        51128,
+        1018,
+        321,
+        458,
+        11,
+        721,
+        366,
+        807,
+        51496
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.8695064024491743,
+      "compression_ratio": 0.9154929577464789,
+      "no_speech_prob": 0.2509323060512543,
+      "words": [
+        {
+          "word": " As",
+          "start": 15.56,
+          "end": 16.96,
+          "probability": 0.012266973964869976
+        },
+        {
+          "word": " we",
+          "start": 16.96,
+          "end": 17.68,
+          "probability": 0.6646162271499634
+        },
+        {
+          "word": " know,",
+          "start": 17.68,
+          "end": 19.08,
+          "probability": 0.8210083246231079
+        },
+        {
+          "word": " things",
+          "start": 19.58,
+          "end": 20.92,
+          "probability": 0.9319804906845093
+        },
+        {
+          "word": " are",
+          "start": 20.92,
+          "end": 21.62,
+          "probability": 0.9311806559562683
+        },
+        {
+          "word": " through",
+          "start": 21.62,
+          "end": 22.4,
+          "probability": 0.13616716861724854
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 22.4,
+      "end": 28.46,
+      "text": " What's next is close at hand",
+      "tokens": [
+        51496,
+        708,
+        311,
+        958,
+        307,
+        1998,
+        412,
+        1011,
+        51804
+      ],
+      "temperature": 0.4,
+      "avg_logprob": -0.8695064024491743,
+      "compression_ratio": 0.9154929577464789,
+      "no_speech_prob": 0.2509323060512543,
+      "words": [
+        {
+          "word": " What's",
+          "start": 22.4,
+          "end": 23.64,
+          "probability": 0.8428007364273071
+        },
+        {
+          "word": " next",
+          "start": 23.64,
+          "end": 24.18,
+          "probability": 0.9988428354263306
+        },
+        {
+          "word": " is",
+          "start": 24.18,
+          "end": 25.3,
+          "probability": 0.9534313082695007
+        },
+        {
+          "word": " close",
+          "start": 25.3,
+          "end": 26.08,
+          "probability": 0.7709974646568298
+        },
+        {
+          "word": " at",
+          "start": 26.08,
+          "end": 27.28,
+          "probability": 0.9871644973754883
+        },
+        {
+          "word": " hand",
+          "start": 27.28,
+          "end": 28.46,
+          "probability": 0.9989319443702698
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 3000,
+      "start": 31.540000000000006,
+      "end": 37.82,
+      "text": " Some rethought to look backwards",
+      "tokens": [
+        50396,
+        2188,
+        319,
+        43135,
+        281,
+        574,
+        12204,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8268954157829285,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.013819175772368908,
+      "words": [
+        {
+          "word": " Some",
+          "start": 31.540000000000006,
+          "end": 32.940000000000005,
+          "probability": 0.2488517165184021
+        },
+        {
+          "word": " rethought",
+          "start": 32.940000000000005,
+          "end": 34.34,
+          "probability": 0.26478538662195206
+        },
+        {
+          "word": " to",
+          "start": 34.34,
+          "end": 34.78,
+          "probability": 0.8983732461929321
+        },
+        {
+          "word": " look",
+          "start": 34.78,
+          "end": 36.24,
+          "probability": 0.9924732446670532
+        },
+        {
+          "word": " backwards",
+          "start": 36.24,
+          "end": 37.82,
+          "probability": 0.8006708025932312
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 3000,
+      "start": 37.82,
+      "end": 43.18,
+      "text": " Or obey a command",
+      "tokens": [
+        50764,
+        1610,
+        19297,
+        257,
+        5622,
+        51680
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.8268954157829285,
+      "compression_ratio": 0.8620689655172413,
+      "no_speech_prob": 0.013819175772368908,
+      "words": [
+        {
+          "word": " Or",
+          "start": 37.82,
+          "end": 39.0,
+          "probability": 0.1655116230249405
+        },
+        {
+          "word": " obey",
+          "start": 39.0,
+          "end": 40.54,
+          "probability": 0.9867782592773438
+        },
+        {
+          "word": " a",
+          "start": 40.54,
+          "end": 41.66,
+          "probability": 0.8986747860908508
+        },
+        {
+          "word": " command",
+          "start": 41.66,
+          "end": 43.18,
+          "probability": 0.2435729056596756
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 4318,
+      "start": 43.18,
+      "end": 44.36,
+      "text": " Ah",
+      "tokens": [
+        50364,
+        2438,
+        51064
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5408952349708194,
+      "compression_ratio": 0.8923076923076924,
+      "no_speech_prob": 0.01844578981399536,
+      "words": [
+        {
+          "word": " Ah",
+          "start": 43.18,
+          "end": 44.36,
+          "probability": 0.013347090221941471
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 4318,
+      "start": 57.82,
+      "end": 64.8,
+      "text": " I'm prepared for what's to come",
+      "tokens": [
+        51064,
+        286,
+        478,
+        4927,
+        337,
+        437,
+        311,
+        281,
+        808,
+        51436
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5408952349708194,
+      "compression_ratio": 0.8923076923076924,
+      "no_speech_prob": 0.01844578981399536,
+      "words": [
+        {
+          "word": " I'm",
+          "start": 57.82,
+          "end": 59.22,
+          "probability": 0.4649018235504627
+        },
+        {
+          "word": " prepared",
+          "start": 59.22,
+          "end": 60.24,
+          "probability": 0.9605817794799805
+        },
+        {
+          "word": " for",
+          "start": 60.24,
+          "end": 61.96,
+          "probability": 0.9614638686180115
+        },
+        {
+          "word": " what's",
+          "start": 61.96,
+          "end": 63.24,
+          "probability": 0.9893135726451874
+        },
+        {
+          "word": " to",
+          "start": 63.24,
+          "end": 63.9,
+          "probability": 0.9981034994125366
+        },
+        {
+          "word": " come",
+          "start": 63.9,
+          "end": 64.8,
+          "probability": 0.9994915723800659
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 4318,
+      "start": 64.8,
+      "end": 69.84,
+      "text": " Pick numbers from above",
+      "tokens": [
+        51436,
+        14129,
+        3547,
+        490,
+        3673,
+        51796
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5408952349708194,
+      "compression_ratio": 0.8923076923076924,
+      "no_speech_prob": 0.01844578981399536,
+      "words": [
+        {
+          "word": " Pick",
+          "start": 64.8,
+          "end": 65.38,
+          "probability": 0.6336981654167175
+        },
+        {
+          "word": " numbers",
+          "start": 65.38,
+          "end": 67.12,
+          "probability": 0.9897458553314209
+        },
+        {
+          "word": " from",
+          "start": 67.12,
+          "end": 68.7,
+          "probability": 0.9937519431114197
+        },
+        {
+          "word": " above",
+          "start": 68.7,
+          "end": 69.84,
+          "probability": 0.9982162117958069
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 6984,
+      "start": 71.66,
+      "end": 79.88,
+      "text": " My choice of words is sore and dumb",
+      "tokens": [
+        50364,
+        1222,
+        3922,
+        295,
+        2283,
+        307,
+        22468,
+        293,
+        10316,
+        50816
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6152674524407638,
+      "compression_ratio": 0.9206349206349206,
+      "no_speech_prob": 0.017371859401464462,
+      "words": [
+        {
+          "word": " My",
+          "start": 71.66,
+          "end": 73.06,
+          "probability": 0.5299311280250549
+        },
+        {
+          "word": " choice",
+          "start": 73.06,
+          "end": 74.44,
+          "probability": 0.8903975486755371
+        },
+        {
+          "word": " of",
+          "start": 74.44,
+          "end": 75.28,
+          "probability": 0.9550551176071167
+        },
+        {
+          "word": " words",
+          "start": 75.28,
+          "end": 76.44,
+          "probability": 0.9768097996711731
+        },
+        {
+          "word": " is",
+          "start": 76.44,
+          "end": 77.18,
+          "probability": 0.9040216207504272
+        },
+        {
+          "word": " sore",
+          "start": 77.18,
+          "end": 78.32,
+          "probability": 0.8382728099822998
+        },
+        {
+          "word": " and",
+          "start": 78.32,
+          "end": 79.28,
+          "probability": 0.978131115436554
+        },
+        {
+          "word": " dumb",
+          "start": 79.28,
+          "end": 79.88,
+          "probability": 0.8598098754882812
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 6984,
+      "start": 79.88,
+      "end": 86.88,
+      "text": " You talk because I can",
+      "tokens": [
+        50816,
+        509,
+        751,
+        570,
+        286,
+        393,
+        51216
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6152674524407638,
+      "compression_ratio": 0.9206349206349206,
+      "no_speech_prob": 0.017371859401464462,
+      "words": [
+        {
+          "word": " You",
+          "start": 79.88,
+          "end": 80.88,
+          "probability": 0.2687707543373108
+        },
+        {
+          "word": " talk",
+          "start": 80.88,
+          "end": 81.56,
+          "probability": 0.9699727892875671
+        },
+        {
+          "word": " because",
+          "start": 81.56,
+          "end": 83.16,
+          "probability": 0.9794410467147827
+        },
+        {
+          "word": " I",
+          "start": 83.16,
+          "end": 84.46,
+          "probability": 0.9820863008499146
+        },
+        {
+          "word": " can",
+          "start": 84.46,
+          "end": 86.88,
+          "probability": 0.38561809062957764
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 8688,
+      "start": 86.88,
+      "end": 88.96,
+      "text": " Ah",
+      "tokens": [
+        50380,
+        2438,
+        50940
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -3.837839889526367,
+      "compression_ratio": 0.2,
+      "no_speech_prob": 0.5121160745620728,
+      "words": [
+        {
+          "word": " Ah",
+          "start": 86.88,
+          "end": 88.96,
+          "probability": 0.0017008172580972314
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 14896,
+      "start": 150.11999999999998,
+      "end": 163.68,
+      "text": " Plunder time, see what we find To take back to the house",
+      "tokens": [
+        50364,
+        2149,
+        6617,
+        565,
+        11,
+        536,
+        437,
+        321,
+        915,
+        1407,
+        747,
+        646,
+        281,
+        264,
+        1782,
+        51114
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.40863529841105145,
+      "compression_ratio": 0.9032258064516129,
+      "no_speech_prob": 0.09770151227712631,
+      "words": [
+        {
+          "word": " Plunder",
+          "start": 150.11999999999998,
+          "end": 151.51999999999998,
+          "probability": 0.3045153506100178
+        },
+        {
+          "word": " time,",
+          "start": 151.51999999999998,
+          "end": 152.92,
+          "probability": 0.9273016452789307
+        },
+        {
+          "word": " see",
+          "start": 153.22,
+          "end": 153.36,
+          "probability": 0.9647493958473206
+        },
+        {
+          "word": " what",
+          "start": 153.36,
+          "end": 154.8,
+          "probability": 0.9980571866035461
+        },
+        {
+          "word": " we",
+          "start": 154.8,
+          "end": 155.52,
+          "probability": 0.9971740245819092
+        },
+        {
+          "word": " find",
+          "start": 155.52,
+          "end": 156.48,
+          "probability": 0.9820650219917297
+        },
+        {
+          "word": " To",
+          "start": 156.48,
+          "end": 157.2,
+          "probability": 0.7170037627220154
+        },
+        {
+          "word": " take",
+          "start": 157.2,
+          "end": 158.3,
+          "probability": 0.9984692931175232
+        },
+        {
+          "word": " back",
+          "start": 158.3,
+          "end": 159.1,
+          "probability": 0.99796462059021
+        },
+        {
+          "word": " to",
+          "start": 159.1,
+          "end": 160.18,
+          "probability": 0.986316978931427
+        },
+        {
+          "word": " the",
+          "start": 160.18,
+          "end": 161.46,
+          "probability": 0.9907633662223816
+        },
+        {
+          "word": " house",
+          "start": 161.46,
+          "end": 163.68,
+          "probability": 0.7915173172950745
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 16368,
+      "start": 163.68,
+      "end": 179.66,
+      "text": " But every name has a patenty And belongs to someone else",
+      "tokens": [
+        50364,
+        583,
+        633,
+        1315,
+        575,
+        257,
+        1947,
+        4179,
+        400,
+        12953,
+        281,
+        1580,
+        1646,
+        51164
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.47634490331013996,
+      "compression_ratio": 0.9491525423728814,
+      "no_speech_prob": 0.11345437169075012,
+      "words": [
+        {
+          "word": " But",
+          "start": 163.68,
+          "end": 165.12,
+          "probability": 0.5809882879257202
+        },
+        {
+          "word": " every",
+          "start": 165.12,
+          "end": 166.86,
+          "probability": 0.8298439383506775
+        },
+        {
+          "word": " name",
+          "start": 166.86,
+          "end": 168.14,
+          "probability": 0.19043749570846558
+        },
+        {
+          "word": " has",
+          "start": 168.14,
+          "end": 168.56,
+          "probability": 0.9129425287246704
+        },
+        {
+          "word": " a",
+          "start": 168.56,
+          "end": 169.32,
+          "probability": 0.9912437200546265
+        },
+        {
+          "word": " patenty",
+          "start": 169.32,
+          "end": 171.46,
+          "probability": 0.35605140030384064
+        },
+        {
+          "word": " And",
+          "start": 171.46,
+          "end": 172.24,
+          "probability": 0.3574928939342499
+        },
+        {
+          "word": " belongs",
+          "start": 172.24,
+          "end": 173.4,
+          "probability": 0.9652879238128662
+        },
+        {
+          "word": " to",
+          "start": 173.4,
+          "end": 174.6,
+          "probability": 0.9979382157325745
+        },
+        {
+          "word": " someone",
+          "start": 174.6,
+          "end": 176.1,
+          "probability": 0.9613093137741089
+        },
+        {
+          "word": " else",
+          "start": 176.1,
+          "end": 179.66,
+          "probability": 0.9131200313568115
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}
